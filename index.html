@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EducaMenteIA - Formação em Inteligência Artificial para Educadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>EducaMente<span>IA</span></h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#aprendizado">Conteúdo</a>
+            <a href="#publico">Público</a>
+            <a href="#motivos">Motivos</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Seção principal -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Transforme sua prática pedagógica com <span>Inteligência Artificial!</span></h2>
+            <p>Participe da formação <strong>EducaMenteIA</strong>, feita para professores da Educação Básica aprenderem a usar IA de forma ética, prática e alinhada à BNCC.</p>
+            <button id="cta">Quero aprender a usar IA na minha sala de aula</button>
+        </div>
+    </section>
+
+    <!-- Formulário -->
+    <section id="inscricao" class="form-section">
+        <h3>Inscreva-se na formação EducaMenteIA</h3>
+        <p>Preencha o formulário abaixo e garanta sua vaga!</p>
+
+        <form id="formInscricao">
+            <input type="text" name="nome" placeholder="Seu nome completo" required>
+            <input type="email" name="email" placeholder="Seu e-mail" required>
+            <input type="text" name="escola" placeholder="Nome da escola ou instituição" required>
+            <select name="cargo" required>
+                <option value="">Selecione seu cargo</option>
+                <option>Professor(a)</option>
+                <option>Coordenador(a)</option>
+                <option>Gestor(a)</option>
+                <option>Outro</option>
+            </select>
+            <button type="submit">Quero participar!</button>
+        </form>
+
+        <p id="mensagemSucesso" class="sucesso" style="display:none;">
+            ✅ Obrigado pela inscrição! Em breve entraremos em contato.
+        </p>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="section">
+        <h3>O que é o EducaMenteIA?</h3>
+        <p>O <strong>EducaMenteIA</strong> é uma iniciativa que oferece formação presencial e online para educadores que querem dominar o uso de ferramentas de Inteligência Artificial de forma ética, criativa e alinhada ao currículo.</p>
+    </section>
+
+    <!-- O que você vai aprender -->
+    <section id="aprendizado" class="section alt">
+        <h3>O que você vai aprender</h3>
+        <ul>
+            <li>✅ Como usar IA para planejar aulas</li>
+            <li>✅ Ética, autoria e plágio com IA</li>
+            <li>✅ Ferramentas que poupam seu tempo</li>
+            <li>✅ Competências digitais na BNCC</li>
+            <li>✅ Aplicações práticas em sala de aula</li>
+        </ul>
+    </section>
+
+    <!-- Público -->
+    <section id="publico" class="section">
+        <h3>Para quem é essa formação?</h3>
+        <ul>
+            <li>👩‍🏫 Professores da Educação Infantil ao Ensino Médio</li>
+            <li>👨‍💼 Gestores e coordenadores pedagógicos</li>
+            <li>🏫 Escolas públicas e privadas</li>
+            <li>💡 Educadores interessados em inovação</li>
+        </ul>
+    </section>
+
+    <!-- Motivos -->
+    <section id="motivos" class="section alt">
+        <h3>Por que participar?</h3>
+        <ul>
+            <li>⭐ Formação contextualizada, prática e feita por especialistas em educação e IA</li>
+            <li>📜 Certificado de participação</li>
+            <li>📚 Material digital gratuito para quem se inscrever</li>
+            <li>🌐 Comunidade de educadores inovadores</li>
+        </ul>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="section">
+        <h3>Depoimentos</h3>
+        <blockquote>“Participei da formação piloto e já uso IA para planejar minhas aulas. Recomendo muito!” <br>— <strong>Profa. Ana Lúcia</strong>, Ensino Fundamental Anos Iniciais</blockquote>
+        <blockquote>“O conteúdo é direto, prático e realmente pensado para quem está no chão da escola. A parte sobre ética e plágio com IA me surpreendeu!” <br>— <strong>Profa. Juliana Santos</strong>, Coordenadora Pedagógica</blockquote>
+    </section>
+
+    <!-- Contato -->
+    <footer id="contato">
+        <h3>Contato e Redes Sociais</h3>
+        <p>
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">WhatsApp</a>
+        </p>
+        <p class="creditos">© 2025 EducaMenteIA. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Redireciona o botão CTA para o formulário
+        document.getElementById("cta").addEventListener("click", () => {
+            document.getElementById("inscricao").scrollIntoView({ behavior: "smooth" });
+        });
+
+        // Simulação de envio do formulário
+        document.getElementById("formInscricao").addEventListener("submit", function(event) {
+            event.preventDefault();
+            this.style.display = "none";
+            document.getElementById("mensagemSucesso").style.display = "block";
+        });
+    </script>
+
+</body>
+</html>
